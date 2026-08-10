@@ -1,0 +1,298 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Wichtig für Handy und Tablet -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Abdullah Web Design</title>
+
+    <!-- CSS-Datei verbinden -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <!-- =========================
+         KOPFBEREICH + NAVIGATION
+    ========================== -->
+
+    <header>
+
+        <nav>
+            <div class="nav-container">
+
+                <div class="logo">
+                    <span>AWD</span>
+                    Abdullah Web Design
+                </div>
+
+                <button class="menu-button" onclick="menuOeffnen()">
+                    ☰
+                </button>
+
+                <div class="nav-links" id="navLinks">
+                    <a href="#start">Startseite</a>
+                    <a href="#leistungen">Leistungen</a>
+                    <a href="#ueber">Über mich</a>
+                    <a href="#kontakt">Kontakt</a>
+                </div>
+
+            </div>
+        </nav>
+
+        <h1>Abdullah Web Design</h1>
+
+        <p>Moderne Websites für Unternehmen</p>
+
+    </header>
+
+
+    <!-- =========================
+         STARTSEITE
+    ========================== -->
+
+    <section class="hero" id="start">
+
+        <h2>Professionelle Websites für Unternehmen</h2>
+
+        <p>
+            Moderne, schnelle und individuelle Webseiten,
+            die Kunden überzeugen.
+        </p>
+
+        <button onclick="zeigeNachricht()">
+            Kostenlose Anfrage
+        </button>
+
+    </section>
+
+
+    <!-- =========================
+         LEISTUNGEN
+    ========================== -->
+
+    <section class="leistungen" id="leistungen">
+
+        <h2>Meine Leistungen</h2>
+
+        <div class="karten">
+
+            <div class="karte">
+
+                <h3>Web Design</h3>
+
+                <p>
+                    Moderne Webseiten mit
+                    professionellem Design.
+                </p>
+
+            </div>
+
+
+            <div class="karte">
+
+                <h3>Responsive Design</h3>
+
+                <p>
+                    Optimiert für Handy,
+                    Tablet und Computer.
+                </p>
+
+            </div>
+
+
+            <div class="karte">
+
+                <h3>Website Betreuung</h3>
+
+                <p>
+                    Änderungen und Wartung
+                    Ihrer Website.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ÜBER MICH
+    ========================== -->
+
+    <section class="ueber" id="ueber">
+
+        <h2>Über mich</h2>
+
+        <p>
+            Ich entwickle moderne Websites für kleine Unternehmen.
+            Mein Ziel ist es, einfache und professionelle Lösungen
+            für meine Kunden zu erstellen.
+        </p>
+
+    </section>
+
+    <section class="vorteile">
+
+        <h2>Warum Abdullah Web Design?</h2>
+
+        <div class="vorteile-karten">
+
+            <div class="vorteil">
+                <h3>⚡ Schnell</h3>
+                <p>
+                    Moderne Websites mit kurzen Ladezeiten und sauberem Aufbau.
+                </p>
+            </div>
+
+            <div class="vorteil">
+                <h3>📱 Mobil optimiert</h3>
+                <p>
+                    Ihre Website funktioniert auf Handy, Tablet und Computer.
+                </p>
+            </div>
+
+            <div class="vorteil">
+                <h3>🤝 Persönlich</h3>
+                <p>
+                    Direkte Betreuung und individuelle Lösungen für Ihr Unternehmen.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+    <section class="preise">
+
+        <h2>Meine Pakete</h2>
+
+        <p class="preise-text">
+            Passende Lösungen für unterschiedliche Anforderungen.
+        </p>
+
+        <div class="preis-karten">
+
+            <div class="preis-karte">
+                <h3>Starter</h3>
+                <div class="preis">ab 499 €</div>
+
+                <p>✓ One-Page Website</p>
+                <p>✓ Responsive Design</p>
+                <p>✓ Kontaktbereich</p>
+                <p>✓ Grundlegende SEO</p>
+
+                <a href="#kontakt" class="preis-button">
+                    Anfragen
+                </a>
+            </div>
+
+
+            <div class="preis-karte empfohlen">
+
+                <div class="badge">BELIEBT</div>
+
+                <h3>Business</h3>
+                <div class="preis">ab 999 €</div>
+
+                <p>✓ Bis zu 5 Seiten</p>
+                <p>✓ Responsive Design</p>
+                <p>✓ Kontaktformular</p>
+                <p>✓ SEO-Grundeinstellung</p>
+                <p>✓ Individuelles Design</p>
+
+                <a href="#kontakt" class="preis-button">
+                    Anfragen
+                </a>
+            </div>
+
+
+            <div class="preis-karte">
+                <h3>Premium</h3>
+                <div class="preis">ab 1.499 €</div>
+
+                <p>✓ Umfangreiche Website</p>
+                <p>✓ Individuelles Design</p>
+                <p>✓ Erweiterte Funktionen</p>
+                <p>✓ SEO-Optimierung</p>
+                <p>✓ Persönliche Betreuung</p>
+
+                <a href="#kontakt" class="preis-button">
+                    Anfragen
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- =========================
+         KONTAKT
+    ========================== -->
+
+    <section class="kontakt" id="kontakt">
+
+        <h2>Kontakt</h2>
+
+        <p>
+            Haben Sie Interesse an einer Website?
+            Schreiben Sie mir.
+        </p>
+
+
+        <form 
+
+    id="kontaktForm"
+    action="https://formspree.io/f/mgawaodb"
+    method="POST"
+>
+
+    <input
+        type="text"
+        name="name"
+        placeholder="Ihr Name"
+        required
+    >
+
+    <input
+        type="email"
+        name="email"
+        placeholder="Ihre E-Mail"
+        required
+    >
+
+    <textarea
+        name="nachricht"
+        placeholder="Ihre Nachricht"
+        required
+    ></textarea>
+
+    <button type="submit">
+        Nachricht senden
+    </button>
+
+        </form>
+
+    </section>
+
+
+    <!-- =========================
+         FUSSBEREICH
+    ========================== -->
+
+    <footer>
+
+        © 2026 Abdullah Web Design
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
