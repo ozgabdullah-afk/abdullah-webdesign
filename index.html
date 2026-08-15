@@ -1,0 +1,864 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Abdullah Web Design</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVIGATION
+    ========================== -->
+
+    <header class="site-header">
+
+        <nav class="navbar">
+
+            <div class="nav-container">
+
+                <a href="#start" class="logo">
+                    <span>AWD</span>
+                    Abdullah Web Design
+                </a>
+
+                <button class="menu-button"
+                        type="button"
+                        onclick="menuOeffnen()"
+                        aria-label="Menü öffnen">
+                    ☰
+                </button>
+
+                <div class="nav-links" id="navLinks">
+                    <a href="#start">Start</a>
+                    <a href="#leistungen">Leistungen</a>
+                    <a href="#projekte">Projekte</a>
+                    <a href="#vorteile">Vorteile</a>
+                    <a href="#preise">Preise</a>
+                    <a href="#ablauf">Ablauf</a>
+                    <a href="#ueber">Über mich</a>
+                    <a href="#kontakt">Kontakt</a>
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <main>
+
+        <section class="hero" id="start">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    Abdullah Web Design
+                </p>
+
+                <h1>
+                    Professionelle Websites für Unternehmen
+                </h1>
+
+                <p class="hero-text">
+                    Moderne, schnelle und individuelle Websites,
+                    die professionell aussehen und auf Smartphone,
+                    Tablet und Computer überzeugen.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#kontakt" class="btn btn-primary">
+                        Kostenlose Anfrage
+                    </a>
+
+                    <a href="#projekte" class="btn btn-secondary">
+                        Projekte ansehen
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             LEISTUNGEN
+        ========================== -->
+
+        <section class="section light-section" id="leistungen">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">
+                        Leistungen
+                    </p>
+
+                    <h2>
+                        Was ich für Ihr Unternehmen umsetze
+                    </h2>
+
+                    <p>
+                        Von der ersten Idee bis zur fertigen Website:
+                        klare Gestaltung, saubere Umsetzung und
+                        Optimierung für alle Geräte.
+                    </p>
+
+                </div>
+
+
+                <div class="cards three-columns">
+
+                    <article class="card">
+                        <div class="card-icon">💻</div>
+
+                        <h3>Web Design</h3>
+
+                        <p>
+                            Moderne Websites mit professionellem,
+                            klarem und individuell abgestimmtem Design.
+                        </p>
+                    </article>
+
+
+                    <article class="card">
+                        <div class="card-icon">📱</div>
+
+                        <h3>Responsive Design</h3>
+
+                        <p>
+                            Optimierte Darstellung auf Smartphone,
+                            Tablet, Notebook und Desktop-PC.
+                        </p>
+                    </article>
+
+
+                    <article class="card">
+                        <div class="card-icon">🛠️</div>
+
+                        <h3>Website Betreuung</h3>
+
+                        <p>
+                            Änderungen, Aktualisierungen und laufende
+                            Betreuung Ihrer Website.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PORTFOLIO
+        ========================== -->
+
+        <section class="section portfolio-section" id="projekte">
+
+            <div class="container">
+
+                <div class="section-heading section-heading-dark">
+
+                    <p class="eyebrow">
+                        Portfolio
+                    </p>
+
+                    <h2>
+                        Ausgewählte Demo-Projekte
+                    </h2>
+
+                    <p>
+                        Beispiele für unterschiedliche Branchen und Designs.
+                    </p>
+
+                </div>
+
+
+                <div class="portfolio-grid">
+
+
+                    <!-- ELEKTRO -->
+
+                    <article class="portfolio-card">
+
+                        <div class="portfolio-image">
+                            <img src="images/Elek1.jpg"
+                                 alt="Vorschau Elektrotechnik Website">
+                        </div>
+
+                        <div class="portfolio-content">
+
+                            <span class="project-type">
+                                Handwerk
+                            </span>
+
+                            <h3>
+                                Elektrotechnik
+                            </h3>
+
+                            <p>
+                                Moderne Unternehmenswebsite für einen
+                                Elektrotechnikbetrieb.
+                            </p>
+
+                            <a href="index_elek.html"
+                               class="project-link">
+                                Projekt ansehen →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- FRISEUR -->
+
+                    <article class="portfolio-card">
+
+                        <div class="portfolio-image">
+                            <img src="images/Frisuer1.jpg"
+                                 alt="Vorschau Friseur Website">
+                        </div>
+
+                        <div class="portfolio-content">
+
+                            <span class="project-type">
+                                Beauty
+                            </span>
+
+                            <h3>
+                                Friseursalon
+                            </h3>
+
+                            <p>
+                                Elegante Website mit Leistungen,
+                                Öffnungszeiten und Kontaktbereich.
+                            </p>
+
+                            <a href="index_friseur.html"
+                               class="project-link">
+                                Projekt ansehen →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- RESTAURANT -->
+
+                    <article class="portfolio-card">
+
+                        <div class="portfolio-image">
+                            <img src="images/Rest1.jpg"
+                                 alt="Vorschau Restaurant Website">
+                        </div>
+
+                        <div class="portfolio-content">
+
+                            <span class="project-type">
+                                Gastronomie
+                            </span>
+
+                            <h3>
+                                Restaurant
+                            </h3>
+
+                            <p>
+                                Moderne Restaurant-Website mit Speisekarte,
+                                Kontakt und Reservierungsbereich.
+                            </p>
+
+                            <a href="index_restaurant.html"
+                               class="project-link">
+                                Projekt ansehen →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             VORTEILE
+        ========================== -->
+
+        <section class="section white-section" id="vorteile">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">
+                        Vorteile
+                    </p>
+
+                    <h2>
+                        Warum Abdullah Web Design?
+                    </h2>
+
+                </div>
+
+
+                <div class="cards three-columns">
+
+                    <article class="card benefit-card">
+
+                        <div class="benefit-number">
+                            01
+                        </div>
+
+                        <h3>
+                            Schnell
+                        </h3>
+
+                        <p>
+                            Klare Strukturen, kurze Ladezeiten
+                            und eine saubere technische Umsetzung.
+                        </p>
+
+                    </article>
+
+
+                    <article class="card benefit-card">
+
+                        <div class="benefit-number">
+                            02
+                        </div>
+
+                        <h3>
+                            Mobil optimiert
+                        </h3>
+
+                        <p>
+                            Ihre Website funktioniert zuverlässig
+                            auf allen wichtigen Bildschirmgrößen.
+                        </p>
+
+                    </article>
+
+
+                    <article class="card benefit-card">
+
+                        <div class="benefit-number">
+                            03
+                        </div>
+
+                        <h3>
+                            Persönlich
+                        </h3>
+
+                        <p>
+                            Direkte Kommunikation und individuelle
+                            Lösungen statt anonymer Massenabfertigung.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             ÜBER MICH
+        ========================== -->
+
+        <section class="section about-section" id="ueber">
+
+            <div class="container about-grid">
+
+                <div>
+
+                    <p class="eyebrow">
+                        Über mich
+                    </p>
+
+                    <h2>
+                        Websites, die verständlich und professionell sind.
+                    </h2>
+
+                </div>
+
+
+                <div class="about-text">
+
+                    <p>
+                        Ich entwickle moderne Websites für kleine
+                        Unternehmen und Selbstständige.
+                    </p>
+
+                    <p>
+                        Mein Ziel ist eine Lösung, die professionell
+                        aussieht, einfach zu bedienen ist und auf
+                        unterschiedlichen Geräten zuverlässig funktioniert.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             PREISE
+        ========================== -->
+
+        <section class="section white-section" id="preise">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">
+                        Pakete
+                    </p>
+
+                    <h2>
+                        Transparente Einstiegspakete
+                    </h2>
+
+                    <p>
+                        Der genaue Preis richtet sich immer nach Umfang
+                        und Anforderungen des Projekts.
+                    </p>
+
+                </div>
+
+
+                <div class="pricing-grid">
+
+
+                    <!-- STARTER -->
+
+                    <article class="price-card">
+
+                        <h3>
+                            Starter
+                        </h3>
+
+                        <p class="price-description">
+                            Für einen professionellen Einstieg.
+                        </p>
+
+                        <div class="price">
+                            <small>ab</small>
+                            499 €
+                        </div>
+
+                        <ul>
+                            <li>One-Page Website</li>
+                            <li>Responsive Design</li>
+                            <li>Kontaktbereich</li>
+                            <li>Grundlegende SEO</li>
+                        </ul>
+
+                        <a href="#kontakt" class="btn btn-dark">
+                            Anfragen
+                        </a>
+
+                    </article>
+
+
+                    <!-- BUSINESS -->
+
+                    <article class="price-card featured">
+
+                        <div class="price-badge">
+                            BELIEBT
+                        </div>
+
+                        <h3>
+                            Business
+                        </h3>
+
+                        <p class="price-description">
+                            Für kleine und mittlere Unternehmen.
+                        </p>
+
+                        <div class="price">
+                            <small>ab</small>
+                            999 €
+                        </div>
+
+                        <ul>
+                            <li>Bis zu 5 Seiten</li>
+                            <li>Responsive Design</li>
+                            <li>Kontaktformular</li>
+                            <li>SEO-Grundeinstellung</li>
+                            <li>Individuelles Design</li>
+                        </ul>
+
+                        <a href="#kontakt" class="btn btn-primary">
+                            Anfragen
+                        </a>
+
+                    </article>
+
+
+                    <!-- PREMIUM -->
+
+                    <article class="price-card">
+
+                        <h3>
+                            Premium
+                        </h3>
+
+                        <p class="price-description">
+                            Für umfangreichere Anforderungen.
+                        </p>
+
+                        <div class="price">
+                            <small>ab</small>
+                            1.499 €
+                        </div>
+
+                        <ul>
+                            <li>Umfangreiche Website</li>
+                            <li>Individuelles Design</li>
+                            <li>Erweiterte Funktionen</li>
+                            <li>SEO-Optimierung</li>
+                            <li>Persönliche Betreuung</li>
+                        </ul>
+
+                        <a href="#kontakt" class="btn btn-dark">
+                            Anfragen
+                        </a>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             ABLAUF
+        ========================== -->
+
+        <section class="section process-section" id="ablauf">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="eyebrow">
+                        Einfach & unkompliziert
+                    </p>
+
+                    <h2>
+                        So entsteht Ihre Website
+                    </h2>
+
+                    <p>
+                        Ein klarer Ablauf von der ersten Idee
+                        bis zur Veröffentlichung.
+                    </p>
+
+                </div>
+
+
+                <div class="process-grid">
+
+                    <article class="process-card">
+
+                        <span>01</span>
+
+                        <h3>
+                            Kennenlernen
+                        </h3>
+
+                        <p>
+                            Wir besprechen Ihr Unternehmen,
+                            Ihre Ziele und Ihre Vorstellungen.
+                        </p>
+
+                    </article>
+
+
+                    <article class="process-card">
+
+                        <span>02</span>
+
+                        <h3>
+                            Planung & Design
+                        </h3>
+
+                        <p>
+                            Struktur, Inhalte und Gestaltung
+                            werden gemeinsam geplant.
+                        </p>
+
+                    </article>
+
+
+                    <article class="process-card">
+
+                        <span>03</span>
+
+                        <h3>
+                            Umsetzung
+                        </h3>
+
+                        <p>
+                            Die Website wird technisch umgesetzt
+                            und für alle Geräte optimiert.
+                        </p>
+
+                    </article>
+
+
+                    <article class="process-card">
+
+                        <span>04</span>
+
+                        <h3>
+                            Online gehen
+                        </h3>
+
+                        <p>
+                            Nach Ihrer Freigabe wird die Website
+                            veröffentlicht.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             CTA
+        ========================== -->
+
+        <section class="cta-section">
+
+            <div class="container cta-content">
+
+                <p class="eyebrow">
+                    Ihr nächster Schritt
+                </p>
+
+                <h2>
+                    Bereit für eine professionelle Website?
+                </h2>
+
+                <p>
+                    Erzählen Sie mir kurz von Ihrem Projekt.
+                    Die erste Anfrage ist unverbindlich.
+                </p>
+
+                <a href="#kontakt" class="btn btn-primary">
+                    Projekt anfragen
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             KONTAKT
+        ========================== -->
+
+        <section class="section contact-section" id="kontakt">
+
+            <div class="container contact-grid">
+
+
+                <div class="contact-intro">
+
+                    <p class="eyebrow">
+                        Kontakt
+                    </p>
+
+                    <h2>
+                        Projekt anfragen
+                    </h2>
+
+                    <p>
+                        Sie benötigen eine neue Website oder möchten
+                        Ihre bestehende Website modernisieren?
+                    </p>
+
+                    <p>
+                        Schreiben Sie mir unverbindlich.
+                    </p>
+
+                </div>
+
+
+                <form class="contact-form"
+                      action="https://formspree.io/f/mgawaodb"
+                      method="POST">
+
+                    <label>
+                        Name
+                        <input type="text"
+                               name="name"
+                               placeholder="Ihr Name"
+                               required>
+                    </label>
+
+
+                    <label>
+                        E-Mail
+                        <input type="email"
+                               name="email"
+                               placeholder="Ihre E-Mail-Adresse"
+                               required>
+                    </label>
+
+
+                    <label>
+                        Unternehmen
+                        <input type="text"
+                               name="unternehmen"
+                               placeholder="Unternehmen (optional)">
+                    </label>
+
+
+                    <label>
+                        Projekt
+                        <select name="projekt">
+                            <option value="">
+                                Was benötigen Sie?
+                            </option>
+
+                            <option value="One-Page Website">
+                                One-Page Website
+                            </option>
+
+                            <option value="Unternehmenswebsite">
+                                Unternehmenswebsite
+                            </option>
+
+                            <option value="Website Überarbeitung">
+                                Website überarbeiten
+                            </option>
+
+                            <option value="Sonstiges">
+                                Sonstiges
+                            </option>
+                        </select>
+                    </label>
+
+
+                    <label>
+                        Nachricht
+                        <textarea name="nachricht"
+                                  placeholder="Erzählen Sie mir kurz von Ihrem Projekt..."
+                                  required></textarea>
+                    </label>
+
+
+                    <button type="submit"
+                            class="btn btn-primary form-button">
+                        Kostenlose Anfrage senden
+                    </button>
+
+                </form>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="container footer-top">
+
+            <div class="footer-brand">
+
+                <div class="footer-logo">
+                    <span>AWD</span>
+                    Abdullah Web Design
+                </div>
+
+                <p>
+                    Moderne Websites für Unternehmen.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="#start">Start</a>
+                <a href="#leistungen">Leistungen</a>
+                <a href="#projekte">Projekte</a>
+                <a href="#preise">Preise</a>
+                <a href="#kontakt">Kontakt</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="impressum.html">
+                    Impressum
+                </a>
+
+                <a href="datenschutz.html">
+                    Datenschutz
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="container footer-bottom">
+
+            <p>
+                © 2026 Abdullah Web Design
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

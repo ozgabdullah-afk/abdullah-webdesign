@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Projektmappenelemente", "Projektmappenelemente", "{84D27F74-D2BA-6C25-2661-968F101900D9}"
+	ProjectSection(SolutionItems) = preProject
+		images\bild.jpg = images\bild.jpg
+		datenschutz.html = datenschutz.html
+		impressum.html = impressum.html
+		index.html = index.html
+		script.js = script.js
+		style.css = style.css
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Projekte", "Projekte", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "images", "images", "{938527F3-16E9-46A2-BA6A-A7DFF1ED7885}"
+	ProjectSection(SolutionItems) = preProject
+		images\bild.jpg = images\bild.jpg
+		..\..\..\..\Downloads\Elek1.jpg = ..\..\..\..\Downloads\Elek1.jpg
+		..\..\..\..\Downloads\Frisuer1.jpg = ..\..\..\..\Downloads\Frisuer1.jpg
+		..\..\..\..\Downloads\Rest1.jpg = ..\..\..\..\Downloads\Rest1.jpg
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Elektrotechnik", "Elektrotechnik", "{D364FDBD-9744-4D01-A88E-E5F6B6837695}"
+	ProjectSection(SolutionItems) = preProject
+		index_elek.html = index_elek.html
+		script_elek.js = script_elek.js
+		style_elek.css = style_elek.css
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Friseur", "Friseur", "{56D56233-043A-4424-AA3D-EEC83783B734}"
+	ProjectSection(SolutionItems) = preProject
+		index_friseur.html = index_friseur.html
+		script_friseur.js = script_friseur.js
+		style_friseur.css = style_friseur.css
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Restaurant", "Restaurant", "{7BB3F13A-805B-47A8-B6AA-212A38B8BF8B}"
+	ProjectSection(SolutionItems) = preProject
+		index_restaurant.html = index_restaurant.html
+		script_restaurant.js = script_restaurant.js
+		style_restaurant.css = style_restaurant.css
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{02EA681E-C7D8-13C7-8484-4AC65E1B71E8} = {84D27F74-D2BA-6C25-2661-968F101900D9}
+		{938527F3-16E9-46A2-BA6A-A7DFF1ED7885} = {84D27F74-D2BA-6C25-2661-968F101900D9}
+		{D364FDBD-9744-4D01-A88E-E5F6B6837695} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{56D56233-043A-4424-AA3D-EEC83783B734} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{7BB3F13A-805B-47A8-B6AA-212A38B8BF8B} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {56BF4122-8C34-428F-BE77-0543ED29324B}
+	EndGlobalSection
+EndGlobal

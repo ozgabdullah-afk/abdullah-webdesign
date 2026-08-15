@@ -1,0 +1,302 @@
+﻿body
+{
+}
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+    background: #f5f5f5;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #101820;
+    padding: 18px 25px;
+}
+
+.nav-container {
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+    .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-size: 16px;
+    }
+
+        .nav-links a:hover {
+            color: #ffb000;
+        }
+
+
+/* HERO */
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    padding: 60px 30px;
+    background: linear-gradient( rgba(16, 24, 32, 0.78), rgba(16, 24, 32, 0.78) ), url("../../images/bild.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-inhalt {
+    width: 100%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.hero-klein {
+    color: #ffb000;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    max-width: 700px;
+    margin: 15px 0;
+    font-size: 58px;
+    line-height: 1.05;
+}
+
+.hero p {
+    max-width: 650px;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 28px;
+    background: #ffb000;
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+
+/* LEISTUNGEN */
+
+.leistungen {
+    padding: 90px 30px;
+    text-align: center;
+}
+
+    .leistungen h2 {
+        font-size: 38px;
+    }
+
+.karten {
+    max-width: 1050px;
+    margin: 50px auto 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.karte {
+    width: 310px;
+    padding: 35px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.icon {
+    font-size: 42px;
+}
+
+.karte h3 {
+    font-size: 23px;
+}
+
+.karte p {
+    color: #555;
+    line-height: 1.6;
+}
+
+
+/* ÜBER UNS */
+
+.ueber {
+    padding: 100px 30px;
+    background: #101820;
+    color: white;
+}
+
+.ueber-inhalt {
+    max-width: 850px;
+    margin: auto;
+}
+
+.kleine-ueberschrift {
+    color: #ffb000;
+    font-weight: bold;
+}
+
+.ueber h2 {
+    font-size: 40px;
+}
+
+.ueber p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+
+/* KONTAKT */
+
+.kontakt {
+    padding: 90px 30px;
+    text-align: center;
+}
+
+    .kontakt h2 {
+        font-size: 38px;
+    }
+
+    .kontakt > p {
+        color: #555;
+    }
+
+    .kontakt form {
+        max-width: 600px;
+        margin: 40px auto 0;
+    }
+
+    .kontakt input,
+    .kontakt textarea {
+        width: 100%;
+        margin-bottom: 15px;
+        padding: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 16px;
+    }
+
+    .kontakt textarea {
+        min-height: 160px;
+    }
+
+    .kontakt button {
+        padding: 15px 30px;
+        background: #ffb000;
+        color: #111;
+        border: none;
+        border-radius: 5px;
+        font-size: 17px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+
+
+/* FOOTER */
+
+footer {
+    padding: 30px;
+    background: #101820;
+    color: #ccc;
+    text-align: center;
+}
+
+    footer a {
+        color: #ffb000;
+        text-decoration: none;
+    }
+
+
+
+.zurueck-portfolio {
+    position: fixed;
+    top: 85px;
+    left: 20px;
+    z-index: 1100;
+    padding: 10px 16px;
+    background: #ffb000;
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+    .zurueck-portfolio:hover {
+        background: #e09a00;
+    }
+
+/* HANDY */
+
+@media (max-width: 700px) {
+
+    .zurueck-portfolio {
+        position: static;
+        display: block;
+        width: fit-content;
+        margin: 15px auto;
+    }
+
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 520px;
+    }
+
+        .hero h1 {
+            font-size: 38px;
+        }
+
+    .karten {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .karte {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .ueber h2 {
+        font-size: 32px;
+    }
+}

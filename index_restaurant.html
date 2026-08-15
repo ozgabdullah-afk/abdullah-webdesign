@@ -1,0 +1,566 @@
+﻿<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>La Tavola | Restaurant</title>
+
+    <link rel="stylesheet" href="style_restaurant.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVIGATION
+    ========================== -->
+
+    <header>
+
+        <nav>
+            <div class="nav-container">
+
+                <div class="logo">
+                    LA TAVOLA
+                </div>
+
+                <button class="menu-button"
+                        type="button"
+                        onclick="menuOeffnen()"
+                        aria-label="Menü öffnen">
+                    ☰
+                </button>
+
+                <div class="nav-links" id="navLinks">
+
+                    <a href="#start">Start</a>
+                    <a href="#ueber">Über uns</a>
+                    <a href="#speisekarte">Speisekarte</a>
+                    <a href="#galerie">Galerie</a>
+                    <a href="#zeiten">Öffnungszeiten</a>
+                    <a href="#kontakt">Kontakt</a>
+
+                </div>
+
+            </div>
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         HERO
+    ========================== -->
+
+    <section class="hero" id="start">
+
+        <div class="hero-inhalt">
+
+            <p class="hero-klein">
+                Genuss • Qualität • Leidenschaft
+            </p>
+
+            <h1>
+                Italienische Küche mit Leidenschaft
+            </h1>
+
+            <p class="hero-text">
+                Frische Zutaten, traditionelle Rezepte und
+                mediterrane Gastfreundschaft in gemütlicher Atmosphäre.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#kontakt" class="button haupt-button">
+                    Tisch anfragen
+                </a>
+
+                <a href="#speisekarte" class="button zweit-button">
+                    Speisekarte ansehen
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ÜBER UNS
+    ========================== -->
+
+    <section class="ueber" id="ueber">
+
+        <div class="ueber-inhalt">
+
+            <div class="ueber-text">
+
+                <p class="kleine-ueberschrift">
+                    Willkommen bei La Tavola
+                </p>
+
+                <h2>
+                    Italienischer Genuss im Herzen der Stadt
+                </h2>
+
+                <p>
+                    Bei La Tavola verbinden wir traditionelle
+                    italienische Küche mit modernen Ideen.
+                </p>
+
+                <p>
+                    Unsere Gerichte werden mit ausgewählten Zutaten
+                    frisch zubereitet. Ob Pizza, Pasta oder
+                    mediterrane Spezialitäten – bei uns steht
+                    der Geschmack im Mittelpunkt.
+                </p>
+
+                <a href="#speisekarte" class="text-button">
+                    Unsere Gerichte entdecken →
+                </a>
+
+            </div>
+
+
+            <div class="ueber-zahlen">
+
+                <div>
+                    <strong>15+</strong>
+                    <span>Jahre Erfahrung</span>
+                </div>
+
+                <div>
+                    <strong>30+</strong>
+                    <span>Gerichte</span>
+                </div>
+
+                <div>
+                    <strong>100%</strong>
+                    <span>Leidenschaft</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         SPEISEKARTE
+    ========================== -->
+
+    <section class="speisekarte" id="speisekarte">
+
+        <p class="kleine-ueberschrift">
+            Unsere Küche
+        </p>
+
+        <h2>
+            Beliebte Gerichte
+        </h2>
+
+        <p class="bereich-text">
+            Eine kleine Auswahl unserer beliebtesten Spezialitäten.
+        </p>
+
+
+        <div class="gerichte">
+
+
+            <article class="gericht">
+
+                <div class="gericht-icon">
+                    🍕
+                </div>
+
+                <div class="gericht-kopf">
+
+                    <h3>
+                        Pizza Margherita
+                    </h3>
+
+                    <span>
+                        12,90 €
+                    </span>
+
+                </div>
+
+                <p>
+                    Tomaten, Mozzarella, frisches Basilikum
+                    und Olivenöl.
+                </p>
+
+            </article>
+
+
+            <article class="gericht">
+
+                <div class="gericht-icon">
+                    🍝
+                </div>
+
+                <div class="gericht-kopf">
+
+                    <h3>
+                        Pasta della Casa
+                    </h3>
+
+                    <span>
+                        16,90 €
+                    </span>
+
+                </div>
+
+                <p>
+                    Hausgemachte Pasta mit saisonalen Zutaten
+                    und Parmesan.
+                </p>
+
+            </article>
+
+
+            <article class="gericht">
+
+                <div class="gericht-icon">
+                    🥗
+                </div>
+
+                <div class="gericht-kopf">
+
+                    <h3>
+                        Insalata Mediterranea
+                    </h3>
+
+                    <span>
+                        13,50 €
+                    </span>
+
+                </div>
+
+                <p>
+                    Frischer Salat, Tomaten, Oliven,
+                    Gemüse und italienisches Dressing.
+                </p>
+
+            </article>
+
+
+            <article class="gericht">
+
+                <div class="gericht-icon">
+                    🍰
+                </div>
+
+                <div class="gericht-kopf">
+
+                    <h3>
+                        Tiramisu
+                    </h3>
+
+                    <span>
+                        7,50 €
+                    </span>
+
+                </div>
+
+                <p>
+                    Italienischer Klassiker nach unserem
+                    traditionellen Hausrezept.
+                </p>
+
+            </article>
+
+
+            <article class="gericht">
+
+                <div class="gericht-icon">
+                    🥩
+                </div>
+
+                <div class="gericht-kopf">
+
+                    <h3>
+                        Tagliata di Manzo
+                    </h3>
+
+                    <span>
+                        24,90 €
+                    </span>
+
+                </div>
+
+                <p>
+                    Rindfleisch mit Rucola,
+                    Parmesan und mediterranen Kräutern.
+                </p>
+
+            </article>
+
+
+            <article class="gericht">
+
+                <div class="gericht-icon">
+                    ☕
+                </div>
+
+                <div class="gericht-kopf">
+
+                    <h3>
+                        Espresso
+                    </h3>
+
+                    <span>
+                        3,20 €
+                    </span>
+
+                </div>
+
+                <p>
+                    Klassischer italienischer Espresso
+                    mit kräftigem Aroma.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         GALERIE
+    ========================== -->
+
+    <section class="galerie" id="galerie">
+
+        <p class="kleine-ueberschrift">
+            Impressionen
+        </p>
+
+        <h2>
+            Ein Blick in unser Restaurant
+        </h2>
+
+        <div class="galerie-grid">
+
+            <div class="galerie-box">
+                🍕
+                <span>Frische Pizza</span>
+            </div>
+
+            <div class="galerie-box">
+                🍝
+                <span>Hausgemachte Pasta</span>
+            </div>
+
+            <div class="galerie-box">
+                🍽️
+                <span>Gemütliches Ambiente</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         ÖFFNUNGSZEITEN
+    ========================== -->
+
+    <section class="zeiten" id="zeiten">
+
+        <div class="zeiten-inhalt">
+
+            <div class="zeiten-text">
+
+                <p class="kleine-ueberschrift">
+                    Öffnungszeiten
+                </p>
+
+                <h2>
+                    Wir freuen uns auf Ihren Besuch
+                </h2>
+
+                <p>
+                    Genießen Sie italienische Küche
+                    in entspannter Atmosphäre.
+                </p>
+
+            </div>
+
+
+            <div class="zeiten-box">
+
+                <div>
+                    <span>Montag</span>
+                    <strong>Geschlossen</strong>
+                </div>
+
+                <div>
+                    <span>Dienstag</span>
+                    <strong>11:30 – 22:00</strong>
+                </div>
+
+                <div>
+                    <span>Mittwoch</span>
+                    <strong>11:30 – 22:00</strong>
+                </div>
+
+                <div>
+                    <span>Donnerstag</span>
+                    <strong>11:30 – 22:00</strong>
+                </div>
+
+                <div>
+                    <span>Freitag</span>
+                    <strong>11:30 – 23:00</strong>
+                </div>
+
+                <div>
+                    <span>Samstag</span>
+                    <strong>11:30 – 23:00</strong>
+                </div>
+
+                <div>
+                    <span>Sonntag</span>
+                    <strong>11:30 – 21:00</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         KONTAKT
+    ========================== -->
+
+    <section class="kontakt" id="kontakt">
+
+        <div class="kontakt-inhalt">
+
+            <div class="kontakt-text">
+
+                <p class="kleine-ueberschrift">
+                    Reservierung & Kontakt
+                </p>
+
+                <h2>
+                    Tisch anfragen
+                </h2>
+
+                <p>
+                    Sie möchten einen Tisch reservieren?
+                    Senden Sie uns Ihre Anfrage.
+                </p>
+
+                <div class="kontakt-daten">
+
+                    <p>
+                        <strong>Adresse</strong><br>
+                        Musterstraße 20<br>
+                        6020 Innsbruck
+                    </p>
+
+                    <p>
+                        <strong>Telefon</strong><br>
+                        +43 000 000000
+                    </p>
+
+                    <p>
+                        <strong>E-Mail</strong><br>
+                        restaurant@example.at
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <form>
+
+                <input type="text"
+                       placeholder="Ihr Name"
+                       required>
+
+                <input type="email"
+                       placeholder="Ihre E-Mail"
+                       required>
+
+                <input type="tel"
+                       placeholder="Telefonnummer">
+
+                <input type="date">
+
+                <input type="time">
+
+                <select>
+                    <option value="">
+                        Anzahl Personen
+                    </option>
+
+                    <option>1 Person</option>
+                    <option>2 Personen</option>
+                    <option>3 Personen</option>
+                    <option>4 Personen</option>
+                    <option>5 Personen</option>
+                    <option>6 Personen</option>
+                    <option>7+ Personen</option>
+                </select>
+
+                <textarea placeholder="Ihre Nachricht oder besondere Wünsche"></textarea>
+
+                <button type="submit">
+                    Tisch anfragen
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <div class="footer-inhalt">
+
+            <div>
+                <strong>LA TAVOLA</strong>
+
+                <p>
+                    Italienische Küche & Gastfreundschaft
+                </p>
+            </div>
+
+            <div>
+                <p>
+                    © 2026 La Tavola
+                </p>
+
+                <a href="index.html">
+                    ← Zurück zu Abdullah Web Design
+                </a>
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script src="script_restaurant.js"></script>
+
+</body>
+
+</html>

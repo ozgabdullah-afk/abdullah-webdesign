@@ -1,0 +1,643 @@
+﻿/* =========================================
+   GRUNDEINSTELLUNGEN
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8f6f3;
+    color: #2c2c2c;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #1f1f1f;
+    padding: 18px 25px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+}
+
+    .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-size: 16px;
+        transition: 0.2s;
+    }
+
+        .nav-links a:hover {
+            color: #c79a6b;
+        }
+
+
+/* Hamburger */
+
+.menu-button {
+    display: none;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+    min-height: 650px;
+    padding: 70px 30px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient( rgba(20, 20, 20, 0.62), rgba(20, 20, 20, 0.62) ), url("../../images/bild.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-inhalt {
+    width: 100%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.hero-klein {
+    margin-bottom: 15px;
+    color: #d8b187;
+    font-size: 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    max-width: 750px;
+    margin: 0;
+    font-size: 58px;
+    line-height: 1.05;
+}
+
+.hero-text {
+    max-width: 650px;
+    margin-top: 25px;
+    font-size: 20px;
+    line-height: 1.7;
+    color: #f2f2f2;
+}
+
+.hero-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.button {
+    display: inline-block;
+    padding: 15px 26px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.haupt-button {
+    background: #c79a6b;
+    color: #111;
+}
+
+    .haupt-button:hover {
+        background: #b68658;
+        transform: translateY(-2px);
+    }
+
+.zweit-button {
+    border: 1px solid white;
+    color: white;
+}
+
+    .zweit-button:hover {
+        background: white;
+        color: #111;
+    }
+
+
+/* =========================================
+   ALLGEMEINE ÜBERSCHRIFTEN
+========================================= */
+
+.kleine-ueberschrift {
+    margin-bottom: 10px;
+    color: #b27d49;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.leistungen h2,
+.preise h2,
+.ueber h2,
+.zeiten h2,
+.kontakt h2 {
+    margin-top: 0;
+    font-size: 38px;
+}
+
+
+/* =========================================
+   LEISTUNGEN
+========================================= */
+
+.leistungen {
+    padding: 100px 30px;
+    text-align: center;
+    background: #f8f6f3;
+}
+
+.karten {
+    max-width: 1050px;
+    margin: 50px auto 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.karte {
+    width: 310px;
+    padding: 40px 30px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.25s;
+}
+
+    .karte:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.14);
+    }
+
+.icon {
+    font-size: 44px;
+}
+
+.karte h3 {
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+
+.karte p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   PREISE
+========================================= */
+
+.preise {
+    padding: 100px 30px;
+    background: white;
+    text-align: center;
+}
+
+.preis-liste {
+    max-width: 800px;
+    margin: 45px auto 0;
+}
+
+.preis-zeile {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    padding: 22px 0;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+    .preis-zeile h3 {
+        margin: 0 0 6px;
+        font-size: 20px;
+    }
+
+    .preis-zeile p {
+        margin: 0;
+        color: #777;
+        font-size: 15px;
+    }
+
+    .preis-zeile span {
+        white-space: nowrap;
+        color: #b27d49;
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+
+/* =========================================
+   ÜBER UNS
+========================================= */
+
+.ueber {
+    padding: 100px 30px;
+    background: #262626;
+    color: white;
+}
+
+.ueber-inhalt {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.ueber-text {
+    flex: 1;
+}
+
+    .ueber-text h2 {
+        max-width: 650px;
+    }
+
+    .ueber-text p {
+        color: #ddd;
+        font-size: 17px;
+        line-height: 1.8;
+    }
+
+.ueber-box {
+    width: 320px;
+    padding: 30px;
+    background: #333;
+    border-radius: 12px;
+}
+
+    .ueber-box div {
+        padding: 18px 0;
+        border-bottom: 1px solid #555;
+    }
+
+        .ueber-box div:last-child {
+            border-bottom: none;
+        }
+
+    .ueber-box strong {
+        display: block;
+        color: #d8b187;
+        font-size: 30px;
+    }
+
+    .ueber-box span {
+        color: #ddd;
+        font-size: 15px;
+    }
+
+
+/* =========================================
+   ÖFFNUNGSZEITEN
+========================================= */
+
+.zeiten {
+    padding: 100px 30px;
+    background: #f8f6f3;
+    text-align: center;
+}
+
+.zeiten-box {
+    max-width: 650px;
+    margin: 45px auto 0;
+    background: white;
+    padding: 25px 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+    .zeiten-box div {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 16px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+        .zeiten-box div:last-child {
+            border-bottom: none;
+        }
+
+    .zeiten-box span {
+        color: #555;
+    }
+
+    .zeiten-box strong {
+        color: #222;
+    }
+
+
+/* =========================================
+   KONTAKT
+========================================= */
+
+.kontakt {
+    padding: 100px 30px;
+    background: white;
+}
+
+.kontakt-inhalt {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+.kontakt-text {
+    flex: 1;
+}
+
+    .kontakt-text p {
+        color: #666;
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+.kontakt form {
+    flex: 1;
+    padding: 35px;
+    background: #f8f6f3;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.kontakt input,
+.kontakt textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: inherit;
+    outline: none;
+}
+
+    .kontakt input:focus,
+    .kontakt textarea:focus {
+        border-color: #c79a6b;
+        box-shadow: 0 0 0 2px rgba(199, 154, 107, 0.15);
+    }
+
+.kontakt textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.kontakt button {
+    padding: 15px 28px;
+    background: #c79a6b;
+    color: #111;
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+    .kontakt button:hover {
+        background: #b68658;
+    }
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    padding: 30px;
+    background: #1f1f1f;
+    color: #bbb;
+    text-align: center;
+}
+
+    footer p {
+        margin: 0 0 10px;
+    }
+
+    footer a {
+        color: #d8b187;
+        text-decoration: none;
+    }
+
+        footer a:hover {
+            color: white;
+        }
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 950px) {
+
+    .nav-links {
+        gap: 14px;
+    }
+
+        .nav-links a {
+            font-size: 14px;
+        }
+
+    .ueber-inhalt,
+    .kontakt-inhalt {
+        gap: 35px;
+    }
+}
+
+
+/* =========================================
+   HANDY
+========================================= */
+
+@media (max-width: 700px) {
+
+    /* Navigation */
+
+    nav {
+        padding: 14px 18px;
+    }
+
+    .nav-container {
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 0;
+        padding-top: 15px;
+        text-align: center;
+    }
+
+        .nav-links.aktiv {
+            display: flex;
+        }
+
+        .nav-links a {
+            padding: 12px;
+            font-size: 17px;
+        }
+
+
+    /* Hero */
+
+    .hero {
+        min-height: 560px;
+        padding: 60px 20px;
+    }
+
+        .hero h1 {
+            font-size: 38px;
+        }
+
+    .hero-text {
+        font-size: 18px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+
+    /* Überschriften */
+
+    .leistungen h2,
+    .preise h2,
+    .ueber h2,
+    .zeiten h2,
+    .kontakt h2 {
+        font-size: 30px;
+    }
+
+
+    /* Bereiche */
+
+    .leistungen,
+    .preise,
+    .ueber,
+    .zeiten,
+    .kontakt {
+        padding: 70px 20px;
+    }
+
+
+    /* Leistungen */
+
+    .karten {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .karte {
+        width: 100%;
+        max-width: 360px;
+    }
+
+
+    /* Preise */
+
+    .preis-zeile {
+        align-items: flex-start;
+    }
+
+
+    /* Über uns */
+
+    .ueber-inhalt {
+        flex-direction: column;
+    }
+
+    .ueber-box {
+        width: 100%;
+        max-width: 400px;
+    }
+
+
+    /* Kontakt */
+
+    .kontakt-inhalt {
+        flex-direction: column;
+    }
+
+    .kontakt form {
+        width: 100%;
+    }
+}
+
+
+/* =========================================
+   KLEINE HANDYS
+========================================= */
+
+@media (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero-text {
+        font-size: 16px;
+    }
+
+    .preis-zeile {
+        flex-direction: column;
+    }
+}

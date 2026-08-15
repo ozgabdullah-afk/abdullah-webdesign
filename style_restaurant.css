@@ -1,0 +1,715 @@
+﻿/* =========================================
+   GRUNDEINSTELLUNGEN
+========================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f3ed;
+    color: #2a2a2a;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #17130f;
+    padding: 18px 25px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: #d9b36c;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 24px;
+}
+
+    .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-size: 15px;
+        transition: 0.2s;
+    }
+
+        .nav-links a:hover {
+            color: #d9b36c;
+        }
+
+
+/* Hamburger */
+
+.menu-button {
+    display: none;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero {
+    min-height: 680px;
+    padding: 70px 30px;
+    display: flex;
+    align-items: center;
+    background: linear-gradient( rgba(15, 12, 9, 0.68), rgba(15, 12, 9, 0.68) ), url("../../images/bild.jpg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-inhalt {
+    width: 100%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.hero-klein {
+    margin-bottom: 15px;
+    color: #e2bd79;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    max-width: 760px;
+    margin: 0;
+    font-size: 62px;
+    line-height: 1.05;
+}
+
+.hero-text {
+    max-width: 650px;
+    margin-top: 25px;
+    color: #f0ece7;
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+.hero-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.button {
+    display: inline-block;
+    padding: 15px 26px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.haupt-button {
+    background: #d9b36c;
+    color: #17130f;
+}
+
+    .haupt-button:hover {
+        background: #c59a4f;
+        transform: translateY(-2px);
+    }
+
+.zweit-button {
+    border: 1px solid white;
+    color: white;
+}
+
+    .zweit-button:hover {
+        background: white;
+        color: #17130f;
+    }
+
+
+/* =========================================
+   ALLGEMEINE ÜBERSCHRIFTEN
+========================================= */
+
+.kleine-ueberschrift {
+    margin-bottom: 10px;
+    color: #a87839;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.ueber h2,
+.speisekarte h2,
+.galerie h2,
+.zeiten h2,
+.kontakt h2 {
+    margin-top: 0;
+    font-size: 40px;
+}
+
+
+/* =========================================
+   ÜBER UNS
+========================================= */
+
+.ueber {
+    padding: 100px 30px;
+    background: #fff;
+}
+
+.ueber-inhalt {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+.ueber-text {
+    flex: 1;
+}
+
+    .ueber-text p {
+        color: #666;
+        font-size: 17px;
+        line-height: 1.8;
+    }
+
+.text-button {
+    display: inline-block;
+    margin-top: 15px;
+    color: #9a652e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+    .text-button:hover {
+        color: #c18b50;
+    }
+
+.ueber-zahlen {
+    width: 320px;
+    padding: 30px;
+    background: #17130f;
+    color: white;
+    border-radius: 12px;
+}
+
+    .ueber-zahlen div {
+        padding: 18px 0;
+        border-bottom: 1px solid #3a332d;
+    }
+
+        .ueber-zahlen div:last-child {
+            border-bottom: none;
+        }
+
+    .ueber-zahlen strong {
+        display: block;
+        color: #d9b36c;
+        font-size: 30px;
+    }
+
+    .ueber-zahlen span {
+        color: #ddd;
+        font-size: 15px;
+    }
+
+
+/* =========================================
+   SPEISEKARTE
+========================================= */
+
+.speisekarte {
+    padding: 100px 30px;
+    background: #f7f3ed;
+    text-align: center;
+}
+
+.bereich-text {
+    max-width: 650px;
+    margin: 0 auto 45px;
+    color: #666;
+    font-size: 17px;
+}
+
+.gerichte {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.gericht {
+    padding: 30px;
+    background: white;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+    transition: 0.25s;
+}
+
+    .gericht:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+    }
+
+.gericht-icon {
+    margin-bottom: 18px;
+    font-size: 38px;
+}
+
+.gericht-kopf {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+    .gericht-kopf h3 {
+        margin: 0;
+        font-size: 21px;
+    }
+
+    .gericht-kopf span {
+        color: #a87839;
+        font-size: 18px;
+        font-weight: bold;
+        white-space: nowrap;
+    }
+
+.gericht p {
+    margin-bottom: 0;
+    color: #666;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   GALERIE
+========================================= */
+
+.galerie {
+    padding: 100px 30px;
+    background: #17130f;
+    color: white;
+    text-align: center;
+}
+
+    .galerie h2 {
+        color: white;
+    }
+
+.galerie-grid {
+    max-width: 1050px;
+    margin: 45px auto 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.galerie-box {
+    min-height: 230px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #2a241e;
+    border-radius: 12px;
+    font-size: 62px;
+    transition: 0.25s;
+}
+
+    .galerie-box:hover {
+        transform: translateY(-6px);
+        background: #352d25;
+    }
+
+    .galerie-box span {
+        margin-top: 15px;
+        font-size: 17px;
+    }
+
+
+/* =========================================
+   ÖFFNUNGSZEITEN
+========================================= */
+
+.zeiten {
+    padding: 100px 30px;
+    background: white;
+}
+
+.zeiten-inhalt {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 60px;
+}
+
+.zeiten-text {
+    flex: 1;
+}
+
+    .zeiten-text p {
+        color: #666;
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+.zeiten-box {
+    flex: 1;
+    padding: 30px 35px;
+    background: #f7f3ed;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+    .zeiten-box div {
+        padding: 15px 0;
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        border-bottom: 1px solid #ded6ca;
+    }
+
+        .zeiten-box div:last-child {
+            border-bottom: none;
+        }
+
+    .zeiten-box span {
+        color: #555;
+    }
+
+    .zeiten-box strong {
+        color: #222;
+    }
+
+
+/* =========================================
+   KONTAKT
+========================================= */
+
+.kontakt {
+    padding: 100px 30px;
+    background: #f7f3ed;
+}
+
+.kontakt-inhalt {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+.kontakt-text {
+    flex: 1;
+}
+
+    .kontakt-text > p {
+        color: #666;
+        font-size: 17px;
+        line-height: 1.7;
+    }
+
+.kontakt-daten {
+    margin-top: 30px;
+}
+
+    .kontakt-daten p {
+        color: #555;
+        line-height: 1.7;
+    }
+
+.kontakt form {
+    flex: 1;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.kontakt input,
+.kontakt select,
+.kontakt textarea {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background: white;
+    font-family: inherit;
+    font-size: 16px;
+    outline: none;
+}
+
+    .kontakt input:focus,
+    .kontakt select:focus,
+    .kontakt textarea:focus {
+        border-color: #d9b36c;
+        box-shadow: 0 0 0 2px rgba(217, 179, 108, 0.15);
+    }
+
+.kontakt textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.kontakt button {
+    padding: 15px 28px;
+    background: #d9b36c;
+    color: #17130f;
+    border: none;
+    border-radius: 6px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+    .kontakt button:hover {
+        background: #c59a4f;
+        transform: translateY(-2px);
+    }
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    padding: 35px 25px;
+    background: #17130f;
+    color: #bbb;
+}
+
+.footer-inhalt {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+footer strong {
+    color: #d9b36c;
+    font-size: 21px;
+    letter-spacing: 2px;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+footer a {
+    color: #d9b36c;
+    text-decoration: none;
+}
+
+    footer a:hover {
+        color: white;
+    }
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 950px) {
+
+    .nav-links {
+        gap: 14px;
+    }
+
+        .nav-links a {
+            font-size: 14px;
+        }
+
+    .ueber-inhalt,
+    .zeiten-inhalt,
+    .kontakt-inhalt {
+        gap: 35px;
+    }
+}
+
+
+/* =========================================
+   HANDY
+========================================= */
+
+@media (max-width: 700px) {
+
+    nav {
+        padding: 14px 18px;
+    }
+
+    .nav-container {
+        flex-wrap: wrap;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 0;
+        padding-top: 15px;
+        text-align: center;
+    }
+
+        .nav-links.aktiv {
+            display: flex;
+        }
+
+        .nav-links a {
+            padding: 12px;
+            font-size: 17px;
+        }
+
+
+    .hero {
+        min-height: 560px;
+        padding: 60px 20px;
+    }
+
+        .hero h1 {
+            font-size: 40px;
+        }
+
+    .hero-text {
+        font-size: 18px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+
+    .ueber h2,
+    .speisekarte h2,
+    .galerie h2,
+    .zeiten h2,
+    .kontakt h2 {
+        font-size: 30px;
+    }
+
+
+    .ueber,
+    .speisekarte,
+    .galerie,
+    .zeiten,
+    .kontakt {
+        padding: 70px 20px;
+    }
+
+
+    .ueber-inhalt,
+    .zeiten-inhalt,
+    .kontakt-inhalt {
+        flex-direction: column;
+    }
+
+
+    .ueber-zahlen {
+        width: 100%;
+        max-width: 420px;
+    }
+
+
+    .gerichte {
+        grid-template-columns: 1fr;
+    }
+
+
+    .galerie-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .zeiten-box {
+        width: 100%;
+    }
+
+
+    .kontakt form {
+        width: 100%;
+    }
+
+
+    .footer-inhalt {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+
+/* =========================================
+   KLEINE HANDYS
+========================================= */
+
+@media (max-width: 400px) {
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-text {
+        font-size: 16px;
+    }
+
+    .gericht-kopf {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .zeiten-box div {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
